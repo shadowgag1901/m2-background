@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Background</title>
+  <style>
+    body { font-family: Arial; margin: 20px; }
+
+    .box {
+      padding: 20px; margin: 12px 0; border-radius: 8px;
+      color: white; height: 60px; line-height: 60px;
+    }
+
+    /* 1. solid color */
+    .bg1 { background-color: #e74c3c; }
+
+    /* 2. gradient as background-image */
+    .bg2 { background-image: linear-gradient(to right, #3498db, #2ecc71); }
+
+    /* 3. repeat a pattern */
+    .bg3 {
+      background-color: #636e72;
+      background-image: repeating-linear-gradient(45deg,
+        transparent, transparent 10px,
+        rgba(255,255,255,.1) 10px, rgba(255,255,255,.1) 20px);
+    }
+
+    /* 4. position + no-repeat + fixed size */
+    .bg4 {
+      background-color: #2d3436;
+      background-image: radial-gradient(circle, #fdcb6e, #e17055);
+      background-repeat: no-repeat;
+      background-size: 70px 70px;
+      background-position: right bottom;
+    }
+
+    /* 5. shorthand: color + image + repeat + position/size */
+    .bg5 {
+      background: #6c5ce7 linear-gradient(135deg, #a29bfe, #fd79a8)
+                  no-repeat center / 250px 60px;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>CSS Background Properties</h2>
+
+  <div class="box bg1">1. background-color (solid red)</div>
+  <div class="box bg2">2. background-image (blue → green gradient)</div>
+  <div class="box bg3">3. repeat (striped pattern tiles)</div>
+  <div class="box bg4">4. position: right bottom + no-repeat</div>
+  <div class="box bg5">5. Shorthand: color gradient repeat position/size</div>
+
+</body>
+</html>
